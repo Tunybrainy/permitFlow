@@ -30,15 +30,15 @@ export default function Sidebar({ isOpen, setIsOpen }: SidebarProps) {
       {/* Mobile Overlay: Darkens the screen when sidebar is open on mobile */}
       {isOpen && (
         <div
-          className="fixed inset-0 bg-slate-900/50  lg:hidden backdrop-blur-sm"
+          className="fixed inset-0 z-40 bg-slate-900/50 lg:hidden backdrop-blur-sm"
           onClick={() => setIsOpen(false)}
         />
       )}
 
       <aside
         className={`
-          fixed inset-y-0 left-0  bg-slate-100 border-r border-slate-200 transition-all duration-300 flex flex-col p-4
-          lg:sticky lg:top-0 lg:h-screen
+          fixed inset-y-0 left-0 z-50 bg-slate-100 border-r border-slate-200 transition-all duration-300 flex flex-col p-4
+          lg:sticky lg:top-0 lg:h-screen lg:z-auto
           ${isOpen ? "translate-x-0 w-64" : "-translate-x-full lg:translate-x-0"}
           ${isCollapsed ? "lg:w-20" : "lg:w-64"}
         `}

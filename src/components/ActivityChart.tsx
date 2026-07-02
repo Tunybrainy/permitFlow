@@ -38,9 +38,9 @@ const chartConfig = {
 
 export function PermitTrendsChart() {
   return (
-    <div className="lg:col-span-2 rounded-2xl bg-surface-container-lowest p-8 ring-1 ring-outline-variant/10">
+    <div className="lg:col-span-2 rounded-2xl bg-surface-container-lowest p-4 md:p-6 lg:p-8 ring-1 ring-outline-variant/10 overflow-hidden">
       {/* Header */}
-      <div className="mb-8 flex items-center justify-between">
+      <div className="mb-6 md:mb-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div>
           <h4 className="text-xl font-bold tracking-tight">
             Permit Trends

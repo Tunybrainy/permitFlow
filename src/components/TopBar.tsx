@@ -1,14 +1,19 @@
 import { Bell, Grid, Sparkles, Menu } from "lucide-react";
-import SearchBar from "../components/Searchbar.tsx"
+import SearchBar from "../components/Searchbar.tsx";
 
 type TopNavBarProps = {
   onMenuClick: () => void;
+  isMobileMenuOpen?: boolean;
 };
 
-export default function TopNavBar({ onMenuClick }: TopNavBarProps) {
+export default function TopNavBar({
+  onMenuClick,
+  isMobileMenuOpen,
+}: TopNavBarProps) {
   return (
-    <header className="sticky top-0 z-40 w-full h-16 bg-white/80 backdrop-blur-md border-b border-slate-200/50 flex justify-between items-center px-4 lg:px-8 transition-all">
-
+    <header
+      className={`sticky top-0 z-40 w-full h-16 bg-white/80 backdrop-blur-md border-b border-slate-200/50 ${isMobileMenuOpen ? "hidden lg:flex" : "flex"} justify-between items-center px-4 lg:px-8 transition-all`}
+    >
       <div className="flex items-center gap-4 flex-1">
         <button
           onClick={onMenuClick}
@@ -22,9 +27,15 @@ export default function TopNavBar({ onMenuClick }: TopNavBarProps) {
 
       <div className="flex items-center gap-2 sm:gap-4">
         <nav className="hidden sm:flex items-center gap-2 text-sm font-medium text-slate-500 mr-4">
-          <a className="hover:text-indigo-600 transition-colors" href="#">Docs</a>
-          <a className="hover:text-indigo-600 transition-colors" href="#">API</a>
-          <a className="hover:text-indigo-600 transition-colors" href="#">Changelog</a>
+          <a className="hover:text-indigo-600 transition-colors" href="#">
+            Docs
+          </a>
+          <a className="hover:text-indigo-600 transition-colors" href="#">
+            API
+          </a>
+          <a className="hover:text-indigo-600 transition-colors" href="#">
+            Changelog
+          </a>
         </nav>
 
         <button className="p-2 text-slate-500 hover:text-indigo-600 hover:bg-slate-50 rounded-lg transition-all">

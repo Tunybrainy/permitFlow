@@ -26,7 +26,7 @@ function App() {
         <div className="flex-1 flex flex-col min-w-0">
 
           {/* 3. TopNavBar receives the function to open the mobile menu */}
-          <TopNavBar onMenuClick={() => setIsMobileMenuOpen(true)} />
+          <TopNavBar onMenuClick={() => setIsMobileMenuOpen(true)} isMobileMenuOpen={isMobileMenuOpen} />
 
           {/* 4. Content Area: flex-1 fills remaining vertical space */}
           <main className="flex-1 bg-white p-4 lg:p-8 overflow-auto">

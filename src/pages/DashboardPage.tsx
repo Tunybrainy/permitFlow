@@ -1,15 +1,14 @@
 import Heading from "../components/Heading.tsx"
 import Bentocard from "../components/BentoCards.tsx";
 import { PermitTrendsChart } from "../components/ActivityChart.tsx";
-//import TopNavBar from "../components/TopBar"
-
 import { Calendar, Download } from "lucide-react";
-import { Activity } from "react";
 import { LiveActivity } from "../components/LiveActivity.tsx";
 import { PermitLedger } from "../components/PermitsLedger.tsx";
-
+import permitsData from "../data/permits.json";
+import { useNavigate } from "react-router-dom";
 
 export default function DashboardPage() {
+  const navigate = useNavigate();
     return (
         <section>
             <Heading
@@ -17,7 +16,7 @@ export default function DashboardPage() {
                 title="Overview"
                 description="System-wide permit processing and revenue analytics."
             >
-                <button className="px-4 py-2 bg-surface-container-lowest border border-outline-variant/30 text-sm font-semibold rounded-lg flex items-center gap-2 hover:bg-surface-container-low transition-colors">
+                <button className=" px-4 py-2 bg-surface-container-lowest border border-outline-variant/30 text-sm font-semibold rounded-lg flex items-center gap-2 hover:bg-surface-container-low transition-colors">
 
                 <Calendar size={18} />
                     Last 30 Days
@@ -27,21 +26,39 @@ export default function DashboardPage() {
                   Export Report
                   </button>
 
-            </Heading>
+            </Heading> 
+           
+
 
             <Bentocard />
 
-            <div className="flex flex-row gap-6">
-                <div className="flex-1">
+            <div className="flex flex-col lg:flex-row gap-6">
+                <div className="flex-1 min-w-0">
                     <PermitTrendsChart />
                 </div>
 
-                {/* The wrapper div handles the layout/styling changes */}
-                <div className="w-80 shrink-0">
+                <div className="w-full lg:w-80 shrink-0">
                     <LiveActivity />
                 </div>
             </div>
-            <PermitLedger />
+            <PermitLedger
+              permitsData={permitsData}
+              maxItems={5}
+              title="Recent Permits"
+              footer={
+                <div className="p-4 bg-surface-container-low/20 border-t border-slate-50 flex justify-center">
+                  <button
+                    type="button"
+                    className="text-sm font-bold text-primary hover:text-primary-container transition-colors"
+                    onClick={() => navigate('/permits')}
+                  >
+                    View Entire Database
+                  </button>
+
+                  
+                </div>
+              }
+            />
 
 
 

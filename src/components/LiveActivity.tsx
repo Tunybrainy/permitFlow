@@ -64,7 +64,7 @@ export const LiveActivity: React.FC = () => {
   ];
 
   return (
-    <div className="bg-surface-container-low rounded-2xl p-6 ring-1 ring-outline-variant/10 flex flex-col">
+    <div className="bg-surface-container-low rounded-2xl p-4 md:p-6 ring-1 ring-outline-variant/10 flex flex-col">
       {/* Header */}
       <div className="flex justify-between items-center mb-6">
         <h4 className="text-sm font-bold uppercase tracking-wider text-on-surface-variant">

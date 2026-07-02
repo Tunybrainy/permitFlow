@@ -1,0 +1,502 @@
+[
+  {
+    "id": "#PMT-01050",
+    "applicant": {
+      "name": "Marcus Vance",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Marcus"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-06-24",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01049",
+    "applicant": {
+      "name": "Clara Oswald",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Clara"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-06-21",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01048",
+    "applicant": {
+      "name": "David Miller",
+      "avatarUrl": "https://i.pravatar.cc/40?u=David"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-06-18",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01047",
+    "applicant": {
+      "name": "Linda Zhao",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Linda"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-06-15",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01046",
+    "applicant": {
+      "name": "James Holden",
+      "avatarUrl": "https://i.pravatar.cc/40?u=James"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-06-12",
+    "status": "Rejected"
+  },
+  {
+    "id": "#PMT-01045",
+    "applicant": {
+      "name": "Naomi Nagata",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Naomi"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-06-09",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01044",
+    "applicant": {
+      "name": "Amos Burton",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Amos"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-06-06",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01043",
+    "applicant": {
+      "name": "Chrisjen A.",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Chrisjen"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-06-03",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01042",
+    "applicant": {
+      "name": "Sarah Kim",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Sarah"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-05-31",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01041",
+    "applicant": {
+      "name": "John Carter",
+      "avatarUrl": "https://i.pravatar.cc/40?u=John"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-05-28",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01040",
+    "applicant": {
+      "name": "Emily Stone",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Emily"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-05-25",
+    "status": "Rejected"
+  },
+  {
+    "id": "#PMT-01039",
+    "applicant": {
+      "name": "Michael Ross",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Michael"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-05-22",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01038",
+    "applicant": {
+      "name": "Sophia Patel",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Sophia"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-05-19",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01037",
+    "applicant": {
+      "name": "Daniel Green",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Daniel"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-05-16",
+    "status": "Rejected"
+  },
+  {
+    "id": "#PMT-01036",
+    "applicant": {
+      "name": "Olivia Brown",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Olivia"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-05-13",
+    "status": "Rejected"
+  },
+  {
+    "id": "#PMT-01035",
+    "applicant": {
+      "name": "Ethan Clark",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Ethan"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-05-10",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01034",
+    "applicant": {
+      "name": "Grace Lee",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Grace"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-05-07",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01033",
+    "applicant": {
+      "name": "Noah Davis",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Noah"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-05-04",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01032",
+    "applicant": {
+      "name": "Ava Wilson",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Ava"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-05-01",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01031",
+    "applicant": {
+      "name": "Lucas Moore",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Lucas"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-04-28",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01030",
+    "applicant": {
+      "name": "Mia Taylor",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Mia"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-04-25",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01029",
+    "applicant": {
+      "name": "Henry Young",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Henry"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-04-22",
+    "status": "Rejected"
+  },
+  {
+    "id": "#PMT-01028",
+    "applicant": {
+      "name": "Ella Scott",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Ella"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-04-19",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01027",
+    "applicant": {
+      "name": "Jack Hall",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Jack"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-04-16",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01026",
+    "applicant": {
+      "name": "Liam King",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Liam"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-04-13",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01025",
+    "applicant": {
+      "name": "Chloe Adams",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Chloe"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-04-10",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01024",
+    "applicant": {
+      "name": "Benjamin Wright",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Benjamin"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-04-07",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01023",
+    "applicant": {
+      "name": "Zoe Baker",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Zoe"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-04-04",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01022",
+    "applicant": {
+      "name": "Leo Perez",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Leo"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-04-01",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01021",
+    "applicant": {
+      "name": "Aria Evans",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Aria"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-03-29",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01020",
+    "applicant": {
+      "name": "Mason Hill",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Mason"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-03-26",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01019",
+    "applicant": {
+      "name": "Isabella Reed",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Isabella"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-03-23",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01018",
+    "applicant": {
+      "name": "Logan Cox",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Logan"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-03-20",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01017",
+    "applicant": {
+      "name": "Harper Ward",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Harper"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-03-17",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01016",
+    "applicant": {
+      "name": "Elijah Brooks",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Elijah"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-03-14",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01015",
+    "applicant": {
+      "name": "Scarlett Price",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Scarlett"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-03-11",
+    "status": "Rejected"
+  },
+  {
+    "id": "#PMT-01014",
+    "applicant": {
+      "name": "Owen Kelly",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Owen"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-03-08",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01013",
+    "applicant": {
+      "name": "Lily Cooper",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Lily"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-03-05",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01012",
+    "applicant": {
+      "name": "Jacob Rivera",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Jacob"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-03-02",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01011",
+    "applicant": {
+      "name": "Victoria Gray",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Victoria"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-02-27",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01010",
+    "applicant": {
+      "name": "Nathan Bell",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Nathan"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-02-24",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01009",
+    "applicant": {
+      "name": "Hannah Foster",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Hannah"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-02-21",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01008",
+    "applicant": {
+      "name": "Caleb Hughes",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Caleb"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-02-18",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01007",
+    "applicant": {
+      "name": "Nora Jenkins",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Nora"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-02-15",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01006",
+    "applicant": {
+      "name": "Isaac Long",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Isaac"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-02-12",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01005",
+    "applicant": {
+      "name": "Ruby Flores",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Ruby"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-02-09",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01004",
+    "applicant": {
+      "name": "Wyatt Perry",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Wyatt"
+    },
+    "type": "Industrial",
+    "submissionDate": "2026-02-06",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01003",
+    "applicant": {
+      "name": "Stella Hughes",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Stella"
+    },
+    "type": "Zoning",
+    "submissionDate": "2026-02-03",
+    "status": "Pending"
+  },
+  {
+    "id": "#PMT-01002",
+    "applicant": {
+      "name": "Julian Cook",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Julian"
+    },
+    "type": "Residential",
+    "submissionDate": "2026-01-31",
+    "status": "Approved"
+  },
+  {
+    "id": "#PMT-01001",
+    "applicant": {
+      "name": "Aurora Barnes",
+      "avatarUrl": "https://i.pravatar.cc/40?u=Aurora"
+    },
+    "type": "Commercial",
+    "submissionDate": "2026-01-28",
+    "status": "Pending"
+  }
+]
