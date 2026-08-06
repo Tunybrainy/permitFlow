@@ -6,6 +6,9 @@ import { LiveActivity } from "../components/LiveActivity.tsx";
 import { PermitLedger } from "../components/PermitsLedger.tsx";
 import permitsData from "../data/permits.json";
 import { useNavigate } from "react-router-dom";
+import type { Permit } from "../types/Permits";
+
+const typedPermitsData = permitsData as Permit[];
 
 export default function DashboardPage() {
   const navigate = useNavigate();
@@ -42,7 +45,7 @@ export default function DashboardPage() {
                 </div>
             </div>
             <PermitLedger
-              permitsData={permitsData}
+              permitsData={typedPermitsData}
               maxItems={5}
               title="Recent Permits"
               footer={

@@ -1,15 +1,16 @@
 import { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
-import Sidebar from './components/SideBar.js';
-import TopNavBar from './components/TopBar.js'; // Make sure to import the TopNavBar
-import DashboardPage from './pages/DashboardPage.js';
-import PermitsPage from './pages/PermitsPage.js';
-import FormsPage from './pages/FormsPage.js';
-import ClientsPage from './pages/ClientsPage.js';
-import SettingsPage from './pages/SettingsPage.js';
-import PaymentsPage from './pages/PaymentsPage.js';
-import NotificationsPage from './pages/NotificationsPage.js';
+import Sidebar from './components/SideBar.tsx';
+import TopNavBar from './components/TopBar.tsx'; // Make sure to import the TopNavBar
+import DashboardPage from './pages/DashboardPage.tsx';
+import PermitsPage from './pages/PermitsPage.tsx';
+import PermitDetailPage from './pages/PermitDetailPage.tsx';
+import FormsPage from './pages/FormsPage.tsx';
+import ClientsPage from './pages/ClientsPage.tsx';
+import SettingsPage from './pages/SettingsPage.tsx';
+import PaymentsPage from './pages/PaymentsPage.tsx';
+import NotificationsPage from './pages/NotificationsPage.tsx';
 
 function App() {
   // Logic to handle mobile sidebar toggle
@@ -33,6 +34,7 @@ function App() {
             <Routes>
               <Route path="/" element={<DashboardPage />} />
               <Route path="/permits" element={<PermitsPage />} />
+              <Route path="/permits/:id" element={<PermitDetailPage />} />
               <Route path="/forms" element={<FormsPage />} />
               <Route path="/clients" element={<ClientsPage />} />
               <Route path="/payments" element={<PaymentsPage />} />

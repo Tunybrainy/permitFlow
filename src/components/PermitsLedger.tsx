@@ -1,5 +1,6 @@
 import React from "react";
 import { Filter } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 export type PermitStatus =
   | "Pending"
@@ -38,6 +39,8 @@ export const PermitLedger: React.FC<
   maxItems,
   footer,
 }) => {
+  const navigate = useNavigate();
+
   const displayData = maxItems
     ? permitsData.slice(0, maxItems)
     : permitsData;
@@ -160,7 +163,8 @@ export const PermitLedger: React.FC<
                 return (
                   <tr
                     key={permit.id}
-                    className="group transition-colors hover:bg-surface-container-low/50"
+                    onClick={() => navigate(`/permits/${permit.id}`)}
+                    className="group cursor-pointer transition-colors hover:bg-surface-container-low/50"
                   >
                     <td className="px-6 py-4">
                       <span className="font-mono text-xs font-bold text-primary">
