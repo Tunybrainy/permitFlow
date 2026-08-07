@@ -1,14 +1,14 @@
-import React, { useState } from 'react';
-import Heading from '../components/Heading.tsx';
-import { User, Download } from "lucide-react";
-import StatsGrid from '../components/ClientsComponents/StatsGrid';
-import FilterBar from '../components/ClientsComponents/FilterBar';
-import ClientTable from '../components/ClientsComponents/ClientTable';
-import Pagination from '../components/ClientsComponents/Pagination';
-import RecentActivity from '../components/ClientsComponents/RecentActivity';
-import InsightsCard from '../components/ClientsComponents/InsightsCard';
-import clients from '../data/clients.json';
-import type { Activity, Client } from '../types/Clients';
+import { useState } from 'react';
+import Heading from '../components/ui/Heading.tsx';
+import { User, } from "lucide-react";
+import StatsGrid from '../components/ClientsPage/StatsGrid.tsx';
+import FilterBar from '../components/ClientsPage/FilterBar.tsx';
+import ClientTable from '../components/ClientsPage/ClientTable.tsx';
+import Pagination from '../components/ClientsPage/Pagination.tsx';
+import RecentActivity from '../components/ClientsPage/RecentActivity.tsx';
+import InsightsCard from '../components/ClientsPage/InsightsCard.tsx';
+import data from '../data/data.json';
+import type { Activity, Client } from '../types';
 
 const recent: Activity[] = [
   {
@@ -35,7 +35,7 @@ const recent: Activity[] = [
 ];
 
 export default function ClientPage() {
-  const [clientList] = useState<Client[]>(clients);
+  const [clientList] = useState<Client[]>(data.clients);
 
   return (
     <section className="min-w-0">

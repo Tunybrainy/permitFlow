@@ -98,7 +98,7 @@ export const PermitLedger: React.FC<
       <div className="overflow-x-auto">
         <table
           aria-label="Permit ledger table"
-          className="w-full border-collapse text-left"
+          className="w-full min-w-[42rem] border-collapse text-left"
         >
           <caption className="sr-only">
             List of permit applications

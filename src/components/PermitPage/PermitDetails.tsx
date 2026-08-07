@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import type { Permit, PermitStatus } from '../../types/Permits';
+import type { Permit, PermitStatus } from '../../types';
 
 type PermitDetailsProps = {
   permit: Permit;

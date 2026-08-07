@@ -1,12 +1,12 @@
 import { Link, useParams } from "react-router-dom";
-import type { Permit } from "../types/Permits";
-import permitsData from "../data/permits.json";
-import PermitDetails from "../components/permitComponents/PermitDetails.tsx";
+import type { Permit } from "../../types.ts";
+import data from "../../data/data.json";
+import PermitDetails from "../PermitPage/PermitDetails.tsx";
 
 export default function PermitDetailPage() {
   const { id } = useParams();
 
-  const permit = (permitsData as Permit[]).find(
+  const permit = (data.permits as Permit[]).find(
     (p) => p.id === id
   );
 

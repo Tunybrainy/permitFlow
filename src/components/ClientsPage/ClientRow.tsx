@@ -1,5 +1,5 @@
 
-import type { Client } from '../../types/Clients';
+import type { Client } from '../../types';
 import { EllipsisVertical } from 'lucide-react'; 
 
 interface Props {

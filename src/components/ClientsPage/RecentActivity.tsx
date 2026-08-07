@@ -1,5 +1,5 @@
 import React from 'react';
-import type { Activity } from '../../types/Clients';
+import type { Activity } from '../../types';
 
 export interface RecentActivityProps {
   activities: Activity[];

@@ -1,14 +1,14 @@
 import { Download } from "lucide-react";
-import Heading from "../components/Heading.tsx";
-import PermitFilters from "../components/permitComponents/permitFilter.tsx";
-import { PermitLedger } from "../components/PermitsLedger.tsx";
-import { usePermitFilters } from "../hooks/usePermitFilters.ts";
-import type { Permit, PermitType, PermitStatus } from "../types/Permits";
-import permitsData from "../data/permits.json";
+import Heading from "../components/ui/Heading.tsx";
+import PermitFilters from "../components/PermitPage/permitFilter.tsx";
+import { PermitLedger } from "../components/PermitPage/PermitsLedger.tsx";
+import { usePermitFilters } from "../types";
+import type { Permit, PermitType, PermitStatus } from "../types";
+import data from "../data/data.json";
 
 export default function PermitsPage() {
   const { filters, setFilters, filteredPermits, applyFilters, clearFilters } =
-    usePermitFilters(permitsData as Permit[]);
+    usePermitFilters(data.permits as Permit[]);
 
   return (
     <section className="p-6">

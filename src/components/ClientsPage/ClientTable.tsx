@@ -1,6 +1,6 @@
 import React from 'react';
 import ClientRow from './ClientRow';
-import type { Client } from '../../types/Clients';
+import type { Client } from '../../types';
 
 interface Props {
   clients: Client[];

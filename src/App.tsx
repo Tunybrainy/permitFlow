@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
-import Sidebar from './components/SideBar.tsx';
-import TopNavBar from './components/TopBar.tsx'; // Make sure to import the TopNavBar
+import Sidebar from './components/ui/SideBar.tsx';
+import TopNavBar from './components/ui/TopBar.tsx'; // Make sure to import the TopNavBar
 import DashboardPage from './pages/DashboardPage.tsx';
 import PermitsPage from './pages/PermitsPage.tsx';
-import PermitDetailPage from './pages/PermitDetailPage.tsx';
+import PermitDetailPage from './components/PermitPage/PermitDetailPage.tsx';
 import FormsPage from './pages/FormsPage.tsx';
 import ClientsPage from './pages/ClientsPage.tsx';
 import SettingsPage from './pages/SettingsPage.tsx';

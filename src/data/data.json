@@ -1,4 +1,85 @@
-[
+{
+  "members":[
+  {
+    "id": 1,
+    "initials": "JD",
+    "initialsColorClass": "bg-primary-fixed text-primary",
+    "name": "Julianne Davenport",
+    "email": "j.davenport@permitflow.io",
+    "role": "Admin",
+    "roleColorClass": "bg-indigo-50 text-indigo-700 ring-1 ring-inset ring-indigo-700/10",
+    "lastLogin": "Today, 9:42 AM"
+  },
+  {
+    "id": 2,
+    "initials": "RK",
+    "initialsColorClass": "bg-surface-container-high text-on-surface-variant",
+    "name": "Robert Kincaid",
+    "email": "r.kincaid@contractor.net",
+    "role": "Technician",
+    "roleColorClass": "bg-slate-100 text-slate-600 ring-1 ring-inset ring-slate-400/10",
+    "lastLogin": "Oct 24, 2023"
+  },
+  {
+    "id": 3,
+    "initials": "AL",
+    "initialsColorClass": "bg-surface-container-high text-on-surface-variant",
+    "name": "Aria Lopez",
+    "email": "alopez@designbuilt.co",
+    "role": "Viewer",
+    "roleColorClass": "bg-slate-100 text-slate-600 ring-1 ring-inset ring-slate-400/10",
+    "lastLogin": "Nov 12, 2023"
+  }
+  ],
+  "clients": [
+  {
+    "id": 1,
+    "name": "Nexus Holdings",
+    "industry": "Commercial Development",
+    "code": "NH",
+    "initialsColor": "bg-primary/10 text-primary",
+    "permitCount": 42,
+    "spend": 128450,
+    "contact": {
+     "name": "Sarah Jenkins",
+      "email": "s.jenkins@nexusholdings.com"
+    },
+    "status": "Active",
+    "statusColor": "bg-surface-container rounded-full text-[11px] font-bold uppercase tracking-tight",
+    "logoUrl": ""        
+  },
+  {
+    "id": 2,
+    "name": "Blueprint Urban Ltd.",
+    "industry": "Infrastructure",
+    "code": "BL",
+    "initialsColor": "bg-primary-fixed text-blue",
+    "permitCount": 18,
+    "spend": 84200,
+    "contact": {
+      "name": "Marcus Thorne",
+      "email": "mthorne@blueprint.io"
+    },
+    "status": "Onboarding",
+    "statusColor": "bg-primary-fixed text-on-secondary-fixed-variant rounded-full text-[11px] font-bold uppercase tracking-tight"
+  },
+  {
+    "id": 3,
+    "name": "Skyline Ventures",
+    "industry": "Residential Multiâ€‘Family",
+    "code": "SV",
+    "initialsColor": "bg-tertiary-fixed text-tertiary",
+    "permitCount": 0,
+    "spend": 12000,
+    "contact": {
+      "name": "Elena Rodriguez",
+      "email": "e.rod@skyline.vc"
+    },
+    "status": "Inactive",
+    "statusColor": "bg-error-container text-on-error-container rounded-full text-[11px] font-bold uppercase tracking-tight"
+  }
+],
+  "permits": [
   {
     "id": "#PMT-01050",
     "applicant": {
@@ -500,3 +581,4 @@
     "status": "Pending"
   }
 ]
+}

@@ -1,14 +1,14 @@
-import Heading from "../components/Heading.tsx"
-import Bentocard from "../components/BentoCards.tsx";
-import { PermitTrendsChart } from "../components/ActivityChart.tsx";
+import Heading from "../components/ui/Heading.tsx"
+import Bentocard from "../components/ui/BentoCards.tsx";
+import { PermitTrendsChart } from "../components/ui/ActivityChart.tsx";
 import { Calendar, Download } from "lucide-react";
-import { LiveActivity } from "../components/LiveActivity.tsx";
-import { PermitLedger } from "../components/PermitsLedger.tsx";
-import permitsData from "../data/permits.json";
+import { LiveActivity } from "../components/ui/LiveActivity.tsx";
+import { PermitLedger } from "../components/PermitPage/PermitsLedger.tsx";
+import data from "../data/data.json";
 import { useNavigate } from "react-router-dom";
-import type { Permit } from "../types/Permits";
+import type { Permit } from "../types";
 
-const typedPermitsData = permitsData as Permit[];
+const typedPermitsData = data.permits as Permit[];
 
 export default function DashboardPage() {
   const navigate = useNavigate();

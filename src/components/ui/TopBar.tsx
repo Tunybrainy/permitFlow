@@ -1,5 +1,5 @@
 import { Bell, Grid, Sparkles, Menu } from "lucide-react";
-import SearchBar from "../components/Searchbar.tsx";
+import SearchBar from "./Searchbar.tsx";
 
 type TopNavBarProps = {
   onMenuClick: () => void;
