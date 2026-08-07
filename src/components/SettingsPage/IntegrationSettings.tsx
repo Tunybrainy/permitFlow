@@ -1,4 +1,4 @@
-export default function IntegrationSettings() {
+export default function Apikeys() {
   return (
     <section className="rounded-lg bg-white p-4 shadow-sm sm:p-6">
       <h2 className="text-lg font-semibold text-slate-900">Integrations</h2>

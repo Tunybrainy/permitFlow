@@ -73,8 +73,8 @@ const PermitBentoCard: React.FC = () => {
               </span>
             </div>
           </div>
-        );
-      })}
+            );
+          })}
     </section>
   );
 };

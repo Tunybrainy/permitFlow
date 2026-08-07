@@ -84,13 +84,13 @@ export type PermitFilters = {
   dateRange: DateRange;
 };
 
-export interface TabItem {
+export type TabItem = {
   id: string
   name: string
   icon?: LucideIcon
 }
 
-export interface Workspace {
+export type Workspace = {
   workspaceName: string
   apiKey: string
 }
@@ -186,8 +186,17 @@ export const tabs: TabItem[] = [
     icon: ShieldCheck,
   },
   {
-    id: 'integration',
-    name: 'Integrations',
+    id: 'ApiKeys',
+    name: 'API keys',
+    icon: Puzzle,
+  },
+  {
+    id: 'Billings',
+    name: 'Billings',
     icon: Puzzle,
   },
 ];
+
+
+
+

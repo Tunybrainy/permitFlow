@@ -2,9 +2,10 @@ import { useState } from 'react';
 import { tabs as tabsData } from '../types';
 import Sidebar from '../components/SettingsPage/Sidebar.tsx';
 import Heading from '../components/ui/Heading.tsx';
-import IntegrationSettings from '../components/SettingsPage/IntegrationSettings.tsx';
 import SecuritySettings from '../components/SettingsPage/SecuritySettings.tsx';
 import TeamSettings from '../components/SettingsPage/TeamSettings.tsx';
+import Apikeys from '../components/SettingsPage/IntegrationSettings.tsx';
+import BillingsSetting from '@/components/SettingsPage/BillingsSetting.tsx';
 
 export default function SettingsPage() {
   const [activeTab, setActiveTab] = useState<string>('team');
@@ -15,8 +16,10 @@ export default function SettingsPage() {
         return <TeamSettings />;
       case 'security':
         return <SecuritySettings />;
-      case 'integration':
-        return <IntegrationSettings />;
+      case 'ApiKeys':
+        return <Apikeys />;
+      case 'Billings':
+        return <BillingsSetting />;  
       default:
         return null;
     }

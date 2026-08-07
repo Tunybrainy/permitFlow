@@ -1,4 +1,9 @@
 {
+
+
+
+
+
   "members":[
   {
     "id": 1,
@@ -66,7 +71,7 @@
   {
     "id": 3,
     "name": "Skyline Ventures",
-    "industry": "Residential Multiâ€‘Family",
+    "industry": "Residential Multi-Family",
     "code": "SV",
     "initialsColor": "bg-tertiary-fixed text-tertiary",
     "permitCount": 0,

@@ -238,7 +238,7 @@ const PermitDetails: React.FC<PermitDetailsProps> = ({ permit }) => {
             <div className="flex-1 overflow-y-auto p-6 space-y-6">
               {/* Log Entry */}
               <div className="flex gap-4">
-                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-surface-container flex items-center justify-center">
+                <div className="shrink-0 w-8 h-8 rounded-full bg-surface-container flex items-center justify-center">
                   <span className="material-symbols-outlined text-sm text-primary" data-icon="add_circle">add_circle</span>
                 </div>
                 <div className="flex-1">
@@ -255,7 +255,7 @@ const PermitDetails: React.FC<PermitDetailsProps> = ({ permit }) => {
               <div className="flex gap-4 relative">
                 {/* Connector Line */}
                 <div className="absolute top-8 left-4 w-px h-full bg-slate-100"></div>
-                <div className="flex-shrink-0 w-8 h-8 rounded-full bg-surface-container flex items-center justify-center">
+                <div className="shrink-0 w-8 h-8 rounded-full bg-surface-container flex items-center justify-center">
                   <span className="material-symbols-outlined text-sm text-on-surface-variant" data-icon="info">info</span>
                 </div>
                 <div className="flex-1">
