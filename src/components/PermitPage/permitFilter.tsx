@@ -1,7 +1,6 @@
-import React from "react";
 import { CalendarDays } from "lucide-react";
 
-interface PermitFiltersProps {
+type PermitFiltersProps = {
   permitType: string;
   status: string;
   dateRange: string;
@@ -12,7 +11,7 @@ interface PermitFiltersProps {
   onApplySearch: () => void;
 }
 
-const PermitFilters: React.FC<PermitFiltersProps> = ({
+export default function PermitFilters({
   permitType,
   status,
   dateRange,
@@ -21,7 +20,7 @@ const PermitFilters: React.FC<PermitFiltersProps> = ({
   onDateRangeClick,
   onClearFilters,
   onApplySearch,
-}) => {
+}: PermitFiltersProps) {
   return (
     <section
       aria-label="Permit filters"
@@ -43,7 +42,7 @@ const PermitFilters: React.FC<PermitFiltersProps> = ({
               id="permit-type"
               value={permitType}
               onChange={(e) => onPermitTypeChange(e.target.value)}
-              className="rounded-lg bg-surface-container-lowest py-2 pl-3 pr-8 text-xs font-semibold ghost-border focus:outline-none focus:ring-2 focus:ring-primary/20"
+              className="rounded-lg bg-surface-container-lowest py-2 pl-3 pr-8 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-primary/20"
             >
               <option value="all">All Types</option>
               <option value="Residential">Residential</option>
@@ -66,7 +65,7 @@ const PermitFilters: React.FC<PermitFiltersProps> = ({
               id="permit-status"
               value={status}
               onChange={(e) => onStatusChange(e.target.value)}
-              className="rounded-lg bg-surface-container-lowest py-2 pl-3 pr-8 text-xs font-semibold ghost-border focus:outline-none focus:ring-2 focus:ring-primary/20"
+              className="rounded-lg bg-surface-container-lowest py-2 pl-3 pr-8 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-primary/20"
             >
               <option value="all">All Statuses</option>
               <option value="Approved">Approved</option>
@@ -85,7 +84,7 @@ const PermitFilters: React.FC<PermitFiltersProps> = ({
               type="button"
               onClick={onDateRangeClick}
               aria-label={`Selected date range: ${dateRange}`}
-              className="flex items-center gap-2 rounded-lg bg-surface-container-lowest px-3 py-2 text-xs font-semibold ghost-border focus:outline-none focus:ring-2 focus:ring-primary/20"
+              className="flex items-center gap-2 rounded-lg bg-surface-container-lowest px-3 py-2 text-xs font-semibold focus:outline-none focus:ring-2 focus:ring-primary/20"
             >
               <CalendarDays
                 size={16}
@@ -117,6 +116,4 @@ const PermitFilters: React.FC<PermitFiltersProps> = ({
       </div>
     </section>
   );
-};
-
-export default PermitFilters;
+}

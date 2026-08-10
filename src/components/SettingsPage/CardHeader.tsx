@@ -1,12 +1,11 @@
-// src/components/CardHeader.tsx
-import React from 'react';
+import type { ReactNode } from 'react';
 
-interface Props {
+type Props = {
   title: string;
-  actions?: React.ReactNode;
+  actions?: ReactNode;
 }
 
-export default function CardHeader({ title, actions  }: Props) {
+export default function CardHeader({ title, actions }: Props) {
   return (
     <div className="flex items-center justify-between py-4 px-6 bg-tertiary-container-lowest rounded-t-lg">
       <h3 className="text-sm font-semibold text-primary">{title}</h3>

@@ -2,7 +2,7 @@
 import type { Client } from '../../types';
 import { EllipsisVertical } from 'lucide-react'; 
 
-interface Props {
+type Props = {
   client: Client;
 }
 
@@ -59,10 +59,13 @@ export default function ClientRow({ client }: Props) {
 
       {/* Actions */}
       <td className="px-6 py-4 text-right">
-        <button className="p-2 text-on-surface-variant hover:bg-white rounded-lg transition-all group-hover:shadow-sm">
-          <EllipsisVertical className=' material-symbols-outlined ' />
-          
-       </button>      
+        <button
+          type="button"
+          aria-label={`Open actions for ${client.name}`}
+          className="p-2 text-on-surface-variant hover:bg-white rounded-lg transition-all group-hover:shadow-sm focus-visible:outline-2 focus-visible:outline-primary"
+        >
+          <EllipsisVertical aria-hidden="true" />
+        </button>
       </td>
     </tr>
   );

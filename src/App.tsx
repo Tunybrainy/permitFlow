@@ -1,16 +1,26 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 import Sidebar from './components/ui/SideBar.tsx';
 import TopNavBar from './components/ui/TopBar.tsx'; // Make sure to import the TopNavBar
-import DashboardPage from './pages/DashboardPage.tsx';
-import PermitsPage from './pages/PermitsPage.tsx';
-import PermitDetailPage from './components/PermitPage/PermitDetailPage.tsx';
-import FormsPage from './pages/FormsPage.tsx';
-import ClientsPage from './pages/ClientsPage.tsx';
-import SettingsPage from './pages/SettingsPage.tsx';
-import PaymentsPage from './pages/PaymentsPage.tsx';
-import NotificationsPage from './pages/NotificationsPage.tsx';
+
+const DashboardPage = lazy(() => import('./pages/DashboardPage.tsx'));
+const PermitsPage = lazy(() => import('./pages/PermitsPage.tsx'));
+const PermitDetailPage = lazy(() => import('./components/PermitPage/PermitDetailPage.tsx'));
+const FormsPage = lazy(() => import('./pages/FormsPage.tsx'));
+const ClientsPage = lazy(() => import('./pages/ClientsPage.tsx'));
+const SettingsPage = lazy(() => import('./pages/SettingsPage.tsx'));
+const PaymentsPage = lazy(() => import('./pages/PaymentsPage.tsx'));
+const NotificationsPage = lazy(() => import('./pages/NotificationsPage.tsx'));
+
+function PageLoader() {
+  return (
+    <div role="status" aria-live="polite" className="flex justify-center p-8">
+      <span className="sr-only">Loading page</span>
+      <div aria-hidden="true" className="h-8 w-8 animate-spin rounded-full border-2 border-primary border-t-transparent" />
+    </div>
+  );
+}
 
 function App() {
   // Logic to handle mobile sidebar toggle
@@ -31,16 +41,18 @@ function App() {
 
           {/* 4. Content Area: flex-1 fills remaining vertical space */}
           <main className="flex-1 bg-white p-4 lg:p-8 overflow-auto">
-            <Routes>
-              <Route path="/" element={<DashboardPage />} />
-              <Route path="/permits" element={<PermitsPage />} />
-              <Route path="/permits/:id" element={<PermitDetailPage />} />
-              <Route path="/forms" element={<FormsPage />} />
-              <Route path="/clients" element={<ClientsPage />} />
-              <Route path="/payments" element={<PaymentsPage />} />
-              <Route path="/notifications" element={<NotificationsPage />} />
-              <Route path="/settings" element={<SettingsPage />} />
-            </Routes>
+            <Suspense fallback={<PageLoader />}>
+              <Routes>
+                <Route path="/" element={<DashboardPage />} />
+                <Route path="/permits" element={<PermitsPage />} />
+                <Route path="/permits/:id" element={<PermitDetailPage />} />
+                <Route path="/forms" element={<FormsPage />} />
+                <Route path="/clients" element={<ClientsPage />} />
+                <Route path="/payments" element={<PaymentsPage />} />
+                <Route path="/notifications" element={<NotificationsPage />} />
+                <Route path="/settings" element={<SettingsPage />} />
+              </Routes>
+            </Suspense>
           </main>
         </div>
 

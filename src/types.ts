@@ -1,16 +1,12 @@
-/// <reference types="vite/client" />
+
 
 import { clsx, type ClassValue } from "clsx"
 import { twMerge } from "tailwind-merge"
 import { useState } from "react"
-import { Puzzle, ShieldCheck, Users, type LucideIcon } from "lucide-react"
+import { Puzzle, ShieldCheck, Users,Banknote, type LucideIcon } from "lucide-react"
 
 
-// src/types.ts
-
-// ... (other interfaces like TabItem, Workspace if they exist) ...
-
-export interface Member {
+export type Member = {
   id: number;
   initials: string;
   initialsColorClass: string; // Tailwind class for background and text
@@ -22,7 +18,7 @@ export interface Member {
 }
 
 
-export interface Client {
+export type Client = {
   id: number;
   name: string;
   industry: string;
@@ -39,7 +35,7 @@ export interface Client {
   statusColor: string;
 }
 
-export interface Activity {
+export type Activity = {
   id: number;
   title: string;
   description: string;
@@ -73,12 +69,12 @@ export type Permit = {
   status: PermitStatus;
 };
 
-export type DateRange = {
+type DateRange = {
   from?: Date;
   to?: Date;
 };
 
-export type PermitFilters = {
+type PermitFilters = {
   type: PermitType | "all";
   status: PermitStatus | "all";
   dateRange: DateRange;
@@ -90,7 +86,7 @@ export type TabItem = {
   icon?: LucideIcon
 }
 
-export type Workspace = {
+type Workspace = {
   workspaceName: string
   apiKey: string
 }
@@ -193,7 +189,7 @@ export const tabs: TabItem[] = [
   {
     id: 'Billings',
     name: 'Billings',
-    icon: Puzzle,
+    icon: Banknote,
   },
 ];
 

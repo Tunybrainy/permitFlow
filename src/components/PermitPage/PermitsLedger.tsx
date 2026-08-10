@@ -1,19 +1,19 @@
-import React from "react";
+import type { KeyboardEvent, ReactNode } from "react";
 import { Filter } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
-export type PermitStatus =
+type PermitStatus =
   | "Pending"
   | "Approved"
   | "Rejected";
 
-export type PermitType =
+type PermitType =
   | "Residential"
   | "Commercial"
   | "Industrial"
   | "Zoning";
 
-export type Permit = {
+type Permit = {
   id: string;
   applicant: {
     name: string;
@@ -24,22 +24,24 @@ export type Permit = {
   status: PermitStatus;
 };
 
-export type PermitLedgerProps = {
+type PermitLedgerProps = {
   title?: string;
   permitsData: Permit[];
   maxItems?: number;
-  footer?: React.ReactNode;
+  footer?: ReactNode;
 };
 
-export const PermitLedger: React.FC<
-  PermitLedgerProps
-> = ({
+export function PermitLedger({
   title = "Permit Ledger",
   permitsData,
   maxItems,
   footer,
-}) => {
+}: PermitLedgerProps) {
   const navigate = useNavigate();
+
+  const openPermit = (id: string) => {
+    navigate(`/permits/${id}`);
+  };
 
   const displayData = maxItems
     ? permitsData.slice(0, maxItems)
@@ -160,11 +162,27 @@ export const PermitLedger: React.FC<
                     permit.status
                   );
 
+                const handleRowKeyDown = (
+                  event: KeyboardEvent<HTMLTableRowElement>
+                ) => {
+                  if (
+                    event.key === "Enter" ||
+                    event.key === " "
+                  ) {
+                    event.preventDefault();
+                    openPermit(permit.id);
+                  }
+                };
+
                 return (
                   <tr
                     key={permit.id}
-                    onClick={() => navigate(`/permits/${permit.id}`)}
-                    className="group cursor-pointer transition-colors hover:bg-surface-container-low/50"
+                    role="link"
+                    tabIndex={0}
+                    aria-label={`View details for permit ${permit.id} by ${permit.applicant.name}`}
+                    onClick={() => openPermit(permit.id)}
+                    onKeyDown={handleRowKeyDown}
+                    className="group cursor-pointer transition-colors hover:bg-surface-container-low/50 focus-visible:bg-surface-container-low/50 focus-visible:outline-2 focus-visible:outline-primary"
                   >
                     <td className="px-6 py-4">
                       <span className="font-mono text-xs font-bold text-primary">
@@ -231,4 +249,4 @@ export const PermitLedger: React.FC<
       {footer}
     </section>
   );
-};
+}

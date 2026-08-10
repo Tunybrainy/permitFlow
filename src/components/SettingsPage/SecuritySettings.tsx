@@ -40,13 +40,13 @@ const sessionLogsData: SessionLogDisplay[] = [
     ipAddress: '104.22.4.15',
   },
 ];
-// -----------------------------------------------------
+
 
 export default function SecuritySettings() {
 
   return (
 
-    <section className="settings-panel space-y-6" id="panel-security" aria-labelledby="security-settings-heading">
+    <section className="space-y-6" id="panel-security" aria-labelledby="security-settings-heading">
       <h2 id="security-settings-heading" className="sr-only">Security Settings</h2> {/* SR-only heading for main section */}
 
       {/* Two-Factor Authentication Card */}
@@ -54,7 +54,7 @@ export default function SecuritySettings() {
         <div className="mb-8 flex flex-col items-start gap-4 md:flex-row md:items-center">
           <div className="shrink-0 flex h-12 w-12 items-center justify-center rounded-xl bg-indigo-50 text-primary">
             {/* Lucide Icon Placeholder: <Shield size={28} /> */}
-            <ShieldAlertIcon className="material-symbols-outlined text-[28px]" aria-hidden="true" />
+            <ShieldAlertIcon size={28} className="text-primary" aria-hidden="true" />
           </div>
           <div className="grow">
             <h3 className="text-xl font-bold tracking-tight text-on-surface" id="two-factor-heading">Two-Factor Authentication</h3>
@@ -72,7 +72,7 @@ export default function SecuritySettings() {
                 aria-checked={twoFactorData.enabled}
                 aria-labelledby="two-factor-heading"
               />
-              <div className="peer h-6 w-11 rounded-full bg-slate-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none"></div>
+              <div className="peer h-6 w-11 rounded-full bg-slate-200 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus-visible:ring-2 peer-focus-visible:ring-primary peer-focus-visible:ring-offset-2"></div>
               <span className="sr-only">{twoFactorData.enabled ? 'Two-Factor Authentication is Enabled' : 'Two-Factor Authentication is Disabled'}</span>
             </label>
           </div>
@@ -138,21 +138,18 @@ export default function SecuritySettings() {
       {/* Session Logs Card */}
       <div className="rounded-2xl border border-slate-200/50 bg-white p-8">
         <h3 className="mb-4 text-lg font-bold text-on-surface" id="session-logs-heading">Session Logs</h3>
-        <div className="space-y-3" role="list" aria-labelledby="session-logs-heading">
+        <ul className="space-y-3" aria-labelledby="session-logs-heading">
           {sessionLogsData.map((log) => {
             const Icon = log.icon;
 
             return (
-              <div
+              <li
                 key={log.id}
                 className="flex flex-col justify-between border-b border-slate-50 py-2 sm:flex-row sm:items-center"
               >
                 <div className="mb-2 flex items-center gap-4 sm:mb-0">
-                  
-                  
-                      <Icon className="h-5 w-5 text-slate-400" aria-hidden="true" />
+                  <Icon className="h-5 w-5 text-slate-400" aria-hidden="true" />
 
-                 
                   <div>
                     <p className="text-sm font-semibold text-on-surface">
                       {log.device} · {log.location}
@@ -164,15 +161,16 @@ export default function SecuritySettings() {
                 </div>
 
                 <button
-                  className="w-fit text-xs font-bold text-primary hover:underline sm:w-auto"
+                  type="button"
+                  className="w-fit text-xs font-bold text-primary hover:underline sm:w-auto focus-visible:outline-2 focus-visible:outline-primary rounded"
                   aria-label={`Revoke session for ${log.device} from ${log.location}`}
                 >
                   Revoke
                 </button>
-              </div>
+              </li>
             );
           })}
-        </div>
+        </ul>
       </div>
     </section>
   );

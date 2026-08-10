@@ -1,7 +1,6 @@
-import React from "react";
 import { TrendingUp, type LucideIcon } from "lucide-react";
 
-interface PermitStat {
+type PermitStat = {
   title: string;
   value: string;
   subtitle: string;
@@ -40,16 +39,15 @@ const stats: PermitStat[] = [
   },
 ];
 
-const PermitBentoCard: React.FC = () => {
+export default function PermitBentoCard() {
   return (
-    <section className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-4">
-      {/* 3. FIXED: Changed () to {} so we can safely declare variables inside */}
-      {stats.map((stat, index) => {
+    <section aria-label="Permit statistics" className="grid grid-cols-1 gap-2 sm:grid-cols-2 md:grid-cols-4">
+      {stats.map((stat) => {
         const IconComponent = stat.icon;
 
         return (
           <div
-            key={index}
+            key={stat.title}
             className="rounded-2xl border border-white/50 bg-surface-container-low p-5 transition-shadow duration-200 hover:shadow-lg"
           >
             <p className="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">
@@ -57,26 +55,19 @@ const PermitBentoCard: React.FC = () => {
             </p>
 
             <div className="mt-3 flex items-end gap-2">
-              <h2 className="text-3xl font-bold tracking-tight">
-                {stat.value}
-              </h2>
+              <p className="text-3xl font-bold tracking-tight">{stat.value}</p>
 
-              <span
-                className={`flex items-center gap-1 text-xs font-bold ${stat.subtitleColor}`}
-              >
+              <span className={`flex items-center gap-1 text-xs font-bold ${stat.subtitleColor}`}>
                 {stat.subtitle}
 
-                {/* 4. SAFE RENDERING: Only render if showTrending is true AND the icon exists */}
                 {stat.showTrending && IconComponent && (
-                  <IconComponent size={14} className="inline-block" />
+                  <IconComponent size={14} aria-hidden="true" className="inline-block" />
                 )}
               </span>
             </div>
           </div>
-            );
-          })}
+        );
+      })}
     </section>
   );
-};
-
-export default PermitBentoCard;
+}
